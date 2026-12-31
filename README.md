@@ -33,3 +33,7 @@ Bluetoothlaag testen zonder printer: start `tool/fake_bluez.py` op een eigen D-B
 ## Dank
 
 Zie [THIRD_PARTY.md](THIRD_PARTY.md). Dit project hoort niet bij Fichero, Karsten International of Action.
+
+## Licentie
+
+[MIT](LICENSE). Je mag de code gebruiken en aanpassen, zolang de naamsvermelding blijft staan.
